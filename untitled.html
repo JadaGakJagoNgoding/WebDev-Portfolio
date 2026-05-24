@@ -20,12 +20,12 @@
            🎨 CSS VARIABLES — Change these to customize!
            ============================================ */
         :root {
-            --primary: #6C63FF;      /* Main color - buttons, links, highlights */
-            --primary-dark: #5A52D5; /* Darker shade for hover effects */
+            --primary: #39bf71;      /* Main color - buttons, links, highlights */
+            --primary-dark: #05cff7; /* Darker shade for hover effects */
             --bg: #0f0f1a;           /* Background color */
             --bg-card: #1a1a2e;      /* Card/section background */
             --text: #e0e0e0;         /* Main text color */
-            --text-muted: #a0a0b0;   /* Secondary text */
+            --text-muted: #b5b488;   /* Secondary text */
             --border: #2a2a3e;       /* Border color */
             --radius: 12px;          /* Rounded corners */
             --shadow: 0 4px 20px rgba(0,0,0,0.3);
@@ -72,7 +72,7 @@
         nav .logo {
             font-size: 1.5rem;
             font-weight: 700;
-            color: var(--primary);
+            color: var(--text-muted);
             text-decoration: none;
         }
 
@@ -122,7 +122,7 @@
         }
 
         .hero-text h1 .highlight {
-            color: var(--primary);
+            color: var(--text-muted);
         }
 
         .hero-text .subtitle {
@@ -160,12 +160,12 @@
         .btn-outline {
             background: transparent;
             border: 2px solid var(--primary);
-            color: var(--primary);
+            color: white;
             margin-left: 1rem;
         }
 
         .btn-outline:hover {
-            background: var(--primary);
+            background: var(--primary-dark);
         }
 
         /* Hero avatar placeholder */
@@ -466,8 +466,7 @@
             <h1>Hi, I'm <span class="highlight">Dadar</span></h1>
             <p class="subtitle">Aspiring Commercial Diver and High School Student</p>
             <p>
-                I build beautiful, functional websites and love turning ideas into
-                real, working code. Always learning, always creating.
+                A student in the field of science, I am currently focusing on finding ways of promoting ocean wildlife and ocean care. I am an ocean and medicine enthusiast.
             </p>
             <div>
                 <a href="#projects" class="btn">View My Work</a>
@@ -489,26 +488,26 @@
         <div class="about-content">
             <div class="about-text">
                 <p>
-                    I'm a passionate web developer who loves creating clean,
-                    user-friendly websites. I started coding in high school
-                    and haven't stopped since!
+                    I'm a geek on the knowledge of the world. 
+                    Frequently surfing the internet, I usually read news about biology, medicine, technology, science and various other topics that may be of interest to me.
                 </p>
                 <p>
-                    When I'm not coding, you can find me exploring new
-                    technologies, contributing to open-source projects,
-                    or learning about UI/UX design.
+                    When I'm not finding interesting new news on the internet,
+                    you may find me studying about new technologies and finding
+                    out how they work. Other than that, you may also find me scrolling
+                    through instagram finding new ideas to work on myself.
                 </p>
                 <div class="about-stats">
                     <div class="stat">
-                        <div class="number" id="projectCount">0</div>
+                        <div class="number" id="projectCount">3</div>
                         <div class="label">Projects</div>
                     </div>
                     <div class="stat">
-                        <div class="number">2+</div>
+                        <div class="number">11+</div>
                         <div class="label">Years Learning</div>
                     </div>
                     <div class="stat">
-                        <div class="number">∞</div>
+                        <div class="number">tan(90°)</div>
                         <div class="label">Curiosity</div>
                     </div>
                 </div>
@@ -526,43 +525,33 @@
 
             <!-- Project Card 1 — Replace with YOUR project! -->
             <div class="project-card">
-                <h3>🏪 E-Commerce Landing Page</h3>
-                <p>A responsive, modern landing page for an online store
-                   built with HTML, CSS, and JavaScript.</p>
+                <h3>🏫 Kalananti WebDev Project</h3>
+                <p>A beginner's effort on making a working website 
+                   (without domain or hosting services) based on the 
+                   knowledge of CSS, JS and HTML. Platform and knowledge modul
+                   shared by Kalananti X Ruangguru</p>
                 <div class="tags">
                     <span class="tag">HTML</span>
                     <span class="tag">CSS</span>
                     <span class="tag">JavaScript</span>
                 </div>
-                <a href="#" class="btn">View Project →</a>
+                <a href="https://web-dev-water--AkbarAkbar14.replit.app" class="btn">View Project →</a>
             </div>
 
             <!-- Project Card 2 -->
             <div class="project-card">
-                <h3>📝 Task Manager App</h3>
-                <p>A simple to-do list application with local storage
-                   support — no backend needed!</p>
+                <h3>😺 Scratch-Based Games</h3>
+                <p>I make games based on the Scratch platform
+                with the idea in mind to learn coding from "scratch".
+                I learned how to utilize X, Y and Z axis to make
+                a 3D perspective in a game and use it to view the avatar
+                from a different angle.</p>
                 <div class="tags">
-                    <span class="tag">HTML</span>
-                    <span class="tag">CSS</span>
-                    <span class="tag">JS (LocalStorage)</span>
+                    <span class="tag">Drag Block Coding</span>
                 </div>
-                <a href="#" class="btn">View Project →</a>
+                <a href="https://scratch.mit.edu/users/zadaathome/projects/" class="btn">View Project →</a>
             </div>
-
-            <!-- Project Card 3 -->
-            <div class="project-card">
-                <h3>🎨 Color Palette Generator</h3>
-                <p>Generate beautiful color palettes with a single click.
-                   Perfect for designers and developers.</p>
-                <div class="tags">
-                    <span class="tag">HTML</span>
-                    <span class="tag">CSS</span>
-                    <span class="tag">JavaScript</span>
-                </div>
-                <a href="#" class="btn">View Project →</a>
-            </div>
-
+  
         </div>
     </section>
 
@@ -579,19 +568,22 @@
                     <span class="skill-item">HTML5</span>
                     <span class="skill-item">CSS3</span>
                     <span class="skill-item">JavaScript</span>
-                    <span class="skill-item">Responsive Design</span>
-                    <span class="skill-item">Flexbox</span>
-                    <span class="skill-item">Grid</span>
                 </div>
             </div>
-
+            <div class="skill-category">
+                <h3>⚙ Tech Skills</h3>
+                <div class="skill-list">
+                    <span class="skill-item">3D CAD (Beginners Competency)</span>
+                    <span class="skill-item">Internet-Based Profiling</span>
+                    <span class="skill-item">Boolean Search Technique</span>
+                </div>
+            </div>
             <div class="skill-category">
                 <h3>🛠️ Tools</h3>
                 <div class="skill-list">
-                    <span class="skill-item">Git & GitHub</span>
-                    <span class="skill-item">VS Code</span>
-                    <span class="skill-item">Figma</span>
-                    <span class="skill-item">Chrome DevTools</span>
+                    <span class="skill-item">GitHub</span>
+                    <span class="skill-item">Replit</span>
+                    <span class="skill-item">Scratch</span>
                 </div>
             </div>
 
@@ -599,8 +591,8 @@
                 <h3>📚 Learning</h3>
                 <div class="skill-list">
                     <span class="skill-item">Python</span>
-                    <span class="skill-item">React (soon!)</span>
-                    <span class="skill-item">Node.js (soon!)</span>
+                    <span class="skill-item">Engine Mechanics</span>
+                    <span class="skill-item">Computer Hardware Theory</span>
                 </div>
             </div>
 
@@ -613,14 +605,17 @@
     <section id="contact">
         <h2>Get In Touch</h2>
         <div class="contact-links">
-            <a href="mailto:your.email@example.com" class="contact-link">
+            <a href="mailto:zadaarrasyid@gmail.com" class="contact-link">
                 📧 Email Me
             </a>
-            <a href="https://github.com/yourusername" target="_blank" class="contact-link">
+            <a href="https://github.com/JadaGakJagoNgoding" target="_blank" class="contact-link">
                 💻 GitHub
             </a>
-            <a href="#" class="contact-link">
+            <a href="https://www.linkedin.com/in/akbar-zada-18a832303/" class="contact-link">
                 💼 LinkedIn
+            </a>
+            <a href="mailto:akbar.zadaarrasyid@wardayaschool.sch.id" class="contact-link">
+                👨 Educational Enquiries
             </a>
         </div>
     </section>
@@ -629,7 +624,7 @@
          📄 FOOTER
          ============================================ -->
     <footer>
-        <p>© <span id="currentYear">2026</span> Your Name — Built with 💜 and vanilla code</p>
+        <p>© <span id="currentYear">2026</span> Akbar Dadar — Built with 💻 and vanilla code</p>
     </footer>
 
     <!-- ============================================
